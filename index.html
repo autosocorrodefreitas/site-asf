@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ASF Auto Socorro de Freitas: guincho pesado e extra pesado, táxi e assistência 24 horas em Bauru e região.">
+<meta name="theme-color" content="#111111">
+<title>ASF Auto Socorro de Freitas | Guincho, Táxi e Assistência 24h</title>
+<style>
+:root{--red:#e21b2d;--dark:#101010;--ink:#202020;--muted:#666;--light:#f4f4f4}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);line-height:1.6}
+a{color:inherit;text-decoration:none}img{max-width:100%;display:block}.container{width:min(1140px,92%);margin:auto}
+header{background:#101010;color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 3px 14px #0003}
+.nav{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:.4px}.brand img{width:58px;height:58px;object-fit:contain}
+.brand span{font-size:17px;line-height:1.15}.brand small{display:block;color:#ccc;font-size:11px;font-weight:500;letter-spacing:1.5px;margin-top:5px}
+nav{display:flex;align-items:center;gap:24px;font-size:14px}nav a:hover{color:var(--red)}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--red);color:#fff;padding:13px 21px;border-radius:4px;font-weight:700;transition:.2s}
+.btn:hover{background:#b91020;transform:translateY(-1px)}
+.hero{min-height:590px;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,#000e 0%,#0009 50%,#0003 100%),url('imagens/caminhao-amarelo.jpeg') center/cover no-repeat}
+.hero-content{max-width:650px;padding:85px 0}.eyebrow{color:#ff5360;text-transform:uppercase;letter-spacing:2px;font-weight:800;font-size:13px}
+h1{font-size:clamp(38px,6vw,66px);line-height:1.04;margin:14px 0 20px}.hero p{font-size:19px;color:#eee;max-width:560px;margin:0 0 28px}
+.section{padding:76px 0}.section-light{background:var(--light)}.section-dark{background:#111;color:#fff}
+.section-title{text-align:center;max-width:720px;margin:0 auto 42px}.section-title h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:8px 0 12px}
+.section-title p{color:var(--muted);margin:0}.section-dark .section-title p{color:#ccc}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}.service-card{background:#fff;border-radius:7px;overflow:hidden;box-shadow:0 8px 25px #00000010}
+.service-card img{width:100%;height:220px;object-fit:cover}.service-card .body{padding:23px}.service-card h3{margin:0 0 8px;font-size:21px}.service-card p{margin:0;color:#666}
+.about{display:grid;grid-template-columns:1fr 1.2fr;gap:55px;align-items:center}.about-logo{background:#111;border-radius:8px;padding:34px;display:grid;place-items:center;min-height:300px}
+.about-logo img{max-width:240px;max-height:240px;object-fit:contain}.about h2{font-size:clamp(29px,4vw,42px);line-height:1.15;margin:8px 0 18px}.about p{color:#555}
+.checks{padding:0;list-style:none;margin:22px 0}.checks li{margin:10px 0;padding-left:28px;position:relative}.checks li:before{content:"✓";position:absolute;left:0;color:var(--red);font-weight:900}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery img{width:100%;height:260px;object-fit:cover;border-radius:6px}
+.coverage{background:linear-gradient(120deg,#171717,#303030);color:#fff;text-align:center}.coverage h2{font-size:clamp(30px,4vw,42px);margin:0 0 12px}
+.coverage p{color:#ddd;font-size:18px;margin:0 auto 24px;max-width:680px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}.contact-box{background:#f5f5f5;border-radius:8px;padding:28px}
+.contact-box h3{margin-top:0;font-size:23px}.contact-item{padding:12px 0;border-bottom:1px solid #ddd}.contact-item:last-child{border:0}
+.contact-item strong{display:block;font-size:13px;text-transform:uppercase;color:#777;letter-spacing:1px}.contact-item a{font-weight:700;overflow-wrap:anywhere}
+footer{background:#090909;color:#ccc;text-align:center;padding:25px 0;font-size:13px}
+.whatsapp-float{position: fixed; 
+    bottom: 25px;
+    right: 25px;
+    background: #25D366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 28px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 9999;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.whatsapp-float span {
+    display: none;
+    font-size: 16px;
+    white-space: nowrap;
+}
+
+.whatsapp-float:hover {
+    width: 160px;
+    padding: 0 18px;
+    justify-content: flex-start;
+}
+
+.whatsapp-float:hover span {
+    display: inline;}
+
+/* ===== AJUSTES RESPONSIVOS / MOBILE ===== */
+img { height: auto; }
+.container { width: min(1140px, 92%); }
+html { scroll-padding-top: 90px; }
+section[id] { scroll-margin-top: 90px; }
+.btn { min-height: 44px; text-align: center; }
+
+@media (max-width: 900px) {
+  .nav { gap: 14px; padding: 12px 0; flex-wrap: wrap; justify-content: center; }
+  .brand { margin-right: auto; }
+  nav { order: 3; width: 100%; justify-content: center; gap: clamp(12px, 3vw, 24px); flex-wrap: wrap; padding: 5px 0 2px; }
+  header .nav > .btn { font-size: 13px; padding: 10px 14px; }
+  .hero { min-height: 500px; background-position: 58% center; }
+  .hero-content { padding: 65px 0; max-width: 580px; }
+  .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+  .service-card:last-child { grid-column: 1 / -1; max-width: 520px; width: 100%; justify-self: center; }
+  .about { grid-template-columns: 1fr 1fr; gap: 30px; }
+  .about-logo { min-height: 260px; padding: 25px; }
+  .gallery { gap: 12px; }
+  .gallery img { height: 220px; }
+  .contact-grid { gap: 24px; }
+}
+
+@media (max-width: 600px) {
+  body { overflow-x: hidden; }
+  .container { width: min(100% - 32px, 540px); }
+  header .nav { min-height: 0; gap: 10px; padding: 10px 0 12px; }
+  .brand { gap: 8px; margin: 0 auto; }
+  .brand img { width: 46px; height: 46px; }
+  .brand span { font-size: 14px; }
+  .brand small { font-size: 9px; letter-spacing: 1.2px; }
+  header .nav > .btn { display: none; }
+  nav { gap: 8px 15px; font-size: 13px; }
+  nav a { padding: 4px 0; }
+  .hero { min-height: 470px; background-position: 62% center; background-size: cover; }
+  .hero-content { padding: 58px 0 64px; max-width: 100%; }
+  .eyebrow { font-size: 11px; letter-spacing: 1.5px; }
+  h1 { font-size: clamp(35px, 10vw, 46px); line-height: 1.06; margin: 12px 0 16px; }
+  .hero p { font-size: 16px; line-height: 1.55; max-width: 440px; margin-bottom: 22px; }
+  .hero .btn { width: 100%; max-width: 340px; padding: 13px 16px; }
+  .section { padding: 52px 0; }
+  .section-title { margin-bottom: 28px; }
+  .section-title h2, .about h2 { font-size: clamp(27px, 7.5vw, 34px); }
+  .section-title p { font-size: 15px; }
+  .cards { grid-template-columns: 1fr; gap: 16px; }
+  .service-card:last-child { grid-column: auto; max-width: none; }
+  .service-card img { height: clamp(190px, 58vw, 245px); }
+  .service-card .body { padding: 19px; }
+  .service-card h3 { font-size: 20px; }
+  .about { grid-template-columns: 1fr; gap: 26px; }
+  .about-logo { min-height: 210px; padding: 22px; }
+  .about-logo img { max-width: 180px; max-height: 180px; }
+  .about p { font-size: 15px; }
+  .checks { margin: 18px 0; }
+  .checks li { margin: 9px 0; }
+  .gallery { grid-template-columns: 1fr; gap: 12px; }
+  .gallery img { height: auto; max-height: 320px; aspect-ratio: 16 / 10; object-fit: cover; }
+  .coverage h2 { font-size: clamp(27px, 7.5vw, 35px); }
+  .coverage p { font-size: 16px; line-height: 1.55; }
+  .coverage .btn { width: 100%; max-width: 340px; }
+  .contact-grid { grid-template-columns: 1fr; gap: 22px; }
+  #contato .btn { width: 100%; max-width: 340px; }
+  .contact-box { padding: 21px; }
+  .contact-box h3 { font-size: 21px; }
+  .contact-item { padding: 11px 0; }
+  .contact-item a { display: inline-block; font-size: 14px; }
+  footer { padding: 22px 10px; font-size: 12px; }
+  .whatsapp-float { right: 14px !important; bottom: 14px !important; width: 56px !important; height: 56px !important; font-size: 26px !important; padding: 0 !important; border-radius: 50% !important; justify-content: center !important; gap: 0 !important; }
+  .whatsapp-float span { display: none !important; }
+  .whatsapp-float:hover { width: 56px !important; }
+}
+
+@media (max-width: 380px) {
+  .container { width: calc(100% - 24px); }
+  nav { gap: 6px 10px; font-size: 12px; }
+  .hero { min-height: 430px; }
+  h1 { font-size: 34px; }
+  .hero p { font-size: 15px; }
+  .brand span { font-size: 13px; }
+}
+
+</style></head>
+<body>
+<header><div class="container nav">
+<a class="brand" href="#inicio"><img src="imagens/logo.png" alt="Logo ASF"><span>ASF AUTO SOCORRO<small>DE FREITAS</small></span></a>
+<nav aria-label="Navegação principal"><a href="#servicos">Serviços</a><a href="#empresa">A empresa</a><a href="#frota">Galeria</a><a href="#contato">Contato</a></nav>
+<a class="btn" href="https://wa.me/5514999033276" target="_blank" rel="noopener">Chamar no WhatsApp</a>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="container"><div class="hero-content">
+<div class="eyebrow">Atendimento em Bauru e região</div><h1>Seu caminho seguro começa aqui.</h1>
+<p>Guincho pesado e extra pesado, táxi e assistência 24 horas. Conte com a ASF quando precisar.</p>
+<a class="btn" href="https://wa.me/5514999033276?text=Ol%C3%A1%2C%20preciso%20de%20atendimento." target="_blank" rel="noopener">Solicitar atendimento</a>
+</div></div></section>
+<section class="section section-light" id="servicos"><div class="container">
+<div class="section-title"><div class="eyebrow">Como podemos ajudar</div><h2>Nossos serviços</h2><p>Soluções para você e seu veículo, com cuidado, confiança e atendimento ágil.</p></div>
+<div class="cards">
+<article class="service-card"><img src="imagens/guincho-lateral-remocao.jpeg" alt="Caminhão guincho pesado da ASF"><div class="body"><h3>Guincho pesado e extra pesado</h3><p>Remoção e transporte de veículos pesados e extra pesados com estrutura adequada.</p></div></article>
+<article class="service-card"><img src="imagens/taxi.jpg" alt="Veículo utilizado no serviço de táxi"><div class="body"><h3>Táxi</h3><p>Transporte com atenção, conforto e confiança para levar você ao seu destino.</p></div></article>
+<article class="service-card"><img src="imagens/bateria.jpg" alt="Atendimento de assistência para bateria"><div class="body"><h3>Assistência 24 horas</h3><p>SOS bateria, auxílio na troca de pneu e suporte quando você mais precisa.</p></div></article>
+</div></div></section>
+<section class="section" id="empresa"><div class="container about">
+<div class="about-logo"><img src="imagens/logo.png" alt="Logotipo ASF Auto Socorro de Freitas"></div>
+<div><div class="eyebrow">Quem somos</div><h2>Compromisso com você em todos os caminhos.</h2>
+<p>A ASF Auto Socorro de Freitas trabalha para oferecer atendimento responsável e de confiança em Bauru e região. Seja em uma remoção de veículo pesado, em uma corrida de táxi ou em uma assistência emergencial, nossa prioridade é ajudar você a seguir em frente.</p>
+<ul class="checks"><li>Atendimento 24 horas para assistência</li><li>Guincho pesado e extra pesado</li><li>Táxi e suporte veicular</li><li>Atuação em Bauru e região</li></ul>
+<strong>Levando você aonde você precisa com cuidado e confiança.</strong></div></div></section>
+<section class="section section-dark" id="frota"><div class="container">
+<div class="section-title"><div class="eyebrow">Nossa estrutura</div><h2>Conheça nosso guincho</h2><p>Equipamento preparado para atender serviços de guincho pesado e extra pesado.</p></div>
+<div class="gallery"><img src="imagens/guincho-frente.jpg" alt="Vista frontal do caminhão guincho"><img src="imagens/guincho-lateral.jpg" alt="Vista lateral do caminhão guincho"><img src="imagens/guincho-traseira.jpg" alt="Equipamentos do caminhão guincho vistos pela traseira"></div>
+</div></section>
+<section class="section coverage"><div class="container"><h2>Estamos em Bauru e região</h2><p>Precisou de guincho, táxi ou assistência? Entre em contato com a ASF e consulte nosso atendimento.</p><a class="btn" href="https://wa.me/5514999033276" target="_blank" rel="noopener">Fale com a ASF</a></div></section>
+<section class="section" id="contato"><div class="container">
+<div class="section-title"><div class="eyebrow">Fale com a gente</div><h2>Conte com a ASF</h2><p>Entre em contato para solicitar atendimento ou tirar suas dúvidas.</p></div>
+<div class="contact-grid"><div><h3>Estamos prontos para ajudar.</h3><p>Chame pelo WhatsApp para agilizar seu atendimento. Para serviços de guincho, informe a localização e o tipo de veículo.</p><a class="btn" href="https://wa.me/5514999033276?text=Ol%C3%A1%2C%20gostaria%20de%20um%20atendimento." target="_blank" rel="noopener">Conversar pelo WhatsApp</a></div>
+<div class="contact-box"><h3>Informações de contato</h3>
+<div class="contact-item"><strong>WhatsApp / Telefone</strong><a href="https://wa.me/5514999033276" target="_blank" rel="noopener">(14) 99903-3276</a></div>
+<div class="contact-item"><strong>E-mail</strong><a href="mailto:autosocorrodefreitas@gmail.com">autosocorrodefreitas@gmail.com</a></div>
+<div class="contact-item"><strong>Instagram</strong><a href="https://www.instagram.com/asfguinchopesadobauru/" target="_blank" rel="noopener">@asfguinchopesadobauru</a></div>
+<div class="contact-item"><strong>Área de atendimento</strong>Bauru e região</div></div></div></div></section>
+</main><footer><div class="container">© <span id="year"></span> ASF Auto Socorro de Freitas. Todos os direitos reservados.</div></footer>
+<a class="whatsapp-float" href="https://wa.me/5514999033276" target="_blank" rel="noopener" aria-label="Fale com a ASF pelo WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+    <span>WhatsApp</span>
+</a>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
